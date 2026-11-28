@@ -27,7 +27,7 @@
       name: jenkins 
       state: started 
 
-  - name: enable jesadins to start at boot time 
+  - name: enable jesadins to st at boot time 
     service: 
       name: jenkins 
       enabled: yes 

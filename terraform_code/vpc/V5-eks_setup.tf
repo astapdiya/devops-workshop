@@ -16,7 +16,7 @@ for_each = toset(["jenkins-master", "build-slave", "ansible"])
 }
 
 resource "aws_security_group" "demo-sg" {
-  name        = "demo-sg"
+  name        = "de-sg"
   description = "SSH Access"
   vpc_id = aws_vpc.dpp-vpc.id 
   
